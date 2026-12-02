@@ -19,3 +19,8 @@ Bu projede Ağ tabanlı programlama dersi için 10 haftalık süreçte geliştir
 **Not:** Bu haftaki güncelleme ve kayıt, ders sürecine katılamamamve kod akışını kendi başıma halletmem ve vize haftasının yoğunluğu nedeniyle geç yüklenmiştir.
 **Amaç:** Formdan alınan ad,yemek,,çorba,tatlı ve içecek seçimlerini 'localStorage' ile kaydedip 'sonuc.html'sayfasında ekrana yazdırmak('script.js','sonuc.html','sonuc.js').
 **4.hafta ekran kaydı:**[videoyu izlemek için tıklayınız](https://drive.google.com/file/d/1_cgab5nRZlzoChY7DoR42TurxMyGjRRF/view?usp=sharing)
+
+## 5.hafta çalışmaları ve sunum videosu
+**Not:** Bu haftaki güncelleme ve kayıt, bir yakınımın ameliyat olmasından dolayı geç yüklenmiştir.
+**Amaç:** Kullancıların ana yemek,çorba,tatlı ve içecek kategorilerindeki tercihlerini toplamak,son seçimi sonuç ekranında göstermek ve localStorage üzerinden tutulan sayaçlarla toplam katılıma göre tercih sayılarını ve yüzdelerini istatistik sayfasında sunmaktır. 
+**5..hafta ekran kaydı:**[videoyu izlemek için tıklayın](https://drive.google.com/file/d/1k0rMrH9vKU_5dpeh72cCPOSAyK09DuaD/view?usp=sharing)
