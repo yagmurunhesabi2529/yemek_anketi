@@ -10,11 +10,26 @@
 </head>
 <body>
     <div class="menu">
-        <a href="index.html">Ana Sayfa</a>
-        <a href="sonuc.html">Sonuçlar</a>
-        <a href="istatistik.html">İstatistikler</a>
-        <a href="hakkinda.html">Hakkında</a>
-        <a href="iletisim.html">İletişim</a>
+        <a href="index.html">
+            <span>Ana Sayfa</span>
+            <img src="images/anasayfa.png" alt="Ana Sayfa" class="menu-ikon">
+        </a>
+        <a href="sonuc.html">
+            <span>Sonuçlar</span>
+            <img src="images/sonuc.png" alt="Sonuçlar" class="menu-ikon">
+        </a>
+        <a href="istatistik.html">
+            <span>İstatistikler</span>
+            <img src="images/istatistik.png" alt="İstatistikler" class="menu-ikon">
+        </a>
+        <a href="hakkinda.html">
+            <span>Hakkında</span>
+            <img src="images/hakkında.png" alt="Hakkında" class="menu-ikon">
+        </a>
+        <a href="iletisim.html">
+            <span>İletişim</span>
+            <img src="images/iletişim.png" alt="İletişim" class="menu-ikon">
+        </a>
 
     </div>
 
@@ -26,42 +41,166 @@
         <input type="text" id="ad" name="ad"><br><br>
 
         <strong>En sevdiğin ana yemek hangisi?</strong><br>
-        <input type="radio"   name="yemek" value="manti"> Mantı<br>
-        <input type="radio"   name="yemek" value="iskender"> İskender<br> 
-        <input type="radio"   name="yemek" value="lahmacun"> Lahmacun<br>
-        <input type="radio"   name="yemek" value="hamburger"> Hamburger<br>        
-        <input type="radio"   name="yemek" value="adana_kebap"> Adana kebap<br>
+      
 
+        <div class="secenekler">
+          <div class="secenek_kutu">
+            <img src="images/manti.png" alt="Mantı" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="yemek" value="manti"> Mantı
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/iskender.png" alt="İskender" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="yemek" value="iskender"> İskender
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/lahmacun.png" alt="Lahmacun" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="yemek" value="lahmacun"> Lahmacun
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/hamburger.png" alt="Hamburger" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="yemek" value="hamburger"> Hamburger
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/adana.png" alt="Adana kebap" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="yemek" value="adana_kebap"> Adana kebap
+            </label>
+          </div>
+        </div>
+         
         <br>
 
         <strong>En sevdiğin çorba hangisi?</strong><br>
-        <input type="radio"   name="corba" value="mercimek"> Mercimek Çorbası<br>
-        <input type="radio"   name="corba" value="ezogelin"> Ezogelin Çorbası<br>
-        <input type="radio"   name="corba" value="mantar"> Kremalı Mantar Çorbası<br>
-        <input type="radio"   name="corba" value="yayla"> Yayla Çorbası<br>
+        <div class="secenekler">
+          <div class="secenek_kutu">
+            <img src="images/mercimekçorbası.png" alt="Mercimek Çorbası" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="corba" value="mercimek"> Mercimek Çorbası
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/ezogelinçorbası.png" alt="Ezogelin Çorbası" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="corba" value="ezogelin"> Ezogelin Çorbası
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/kremalımantar.png" alt="Kremalı Mantar Çorbası" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="corba" value="mantar"> Kremalı Mantar Çorbası
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/yaylaçorbası.png" alt="Yayla Çorbası" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="corba" value="yayla"> Yayla Çorbası
+            </label>
+          </div>
+
+
 
         <br>
 
         <strong>En sevdiğin tatlı hangisi?</strong><br>
-        <input type="radio"   name="tatli" value="ekler"> Ekler<br>
-        <input type="radio"   name="tatli" value="waffle"> Waffle<br>
-        <input type="radio"   name="tatli" value="baklava"> Soğuk Baklava<br>
-        <input type="radio"   name="tatli" value="künefe"> Künefe<br>
-        <input type="radio"   name="tatli" value="trileçe"> Trileçe<br>
+
+        <div class="secenekler">
+          <div class="secenek_kutu">
+            <img src="images/ekler.png" alt="Ekler" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="tatli" value="ekler"> Ekler
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/waffle.png" alt="Waffle" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="tatli" value="waffle"> Waffle
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/soğukbaklava.png" alt="Soğuk Baklava" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="tatli" value="baklava"> Soğuk Baklava
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/künefe.png" alt="Künefe" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="tatli" value="künefe"> Künefe
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/trileçe.png" alt="Trileçe" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="tatli" value="trileçe"> Trileçe
+            </label>
+          </div>
+        </div>
+      
 
         <br>
 
         <strong>En sevdiğin içecek hangisi?</strong><br>
-        <input type="radio"   name="icecek" value="kola"> Kola<br> 
-        <input type="radio"   name="icecek" value="ayran"> Ayran<br>
-        <input type="radio"   name="icecek" value="çay"> Soğuk Çay<br>
-        <input type="radio"   name="icecek" value="şalgam"> Şalgam<br>
-        <input type="radio"   name="icecek" value="gazoz"> Gazoz<br>
+
+        <div class="secenekler">
+          <div class="secenek_kutu">
+            <img src="images/kola.png" alt="Kola" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="icecek" value="kola"> Kola
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/ayran.png" alt="Ayran" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="icecek" value="ayran"> Ayran
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/soğukçay.png" alt="Çay" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="icecek" value="çay"> Soğuk Çay
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/şalgam.png" alt="Şalgam" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="icecek" value="şalgam"> Şalgam
+            </label>
+          </div>
+
+          <div class="secenek_kutu">
+            <img src="images/gazoz.png" alt="Gazoz" class="secenekler_gorsel">
+            <label>
+              <input type="radio" name="icecek" value="gazoz"> Gazoz
+            </label>
+          </div>
+        </div>
+        <button type="submit">Gönder</button>
 
         <br>
 
-        <button type="submit">Gönder</button>
-
+   
     </form>
 
     <script src="script.js"></script>

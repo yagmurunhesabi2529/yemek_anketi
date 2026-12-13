@@ -12,7 +12,7 @@ h1{
 }
 
 form {
-    background: white;
+    background: rgba(255, 255, 255, 0.834);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 2px 5px rgb(60, 0, 255);
@@ -43,4 +43,118 @@ form {
 .menu a:hover {
     color: rgb(216, 61, 201)
 
+}
+
+.secenekler{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.secenek_kutu{
+    width: 135px;
+    padding:10px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.secenekler_gorsel{
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+strong{
+    display: block;
+    width: 100%;
+    flex-basis: 100%;
+    clear:both;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+
+button[type="submit"],
+input[type="submit"]{
+    display:block;
+    width:160px;
+    height: 42px;
+    flex-basis: 100%;
+    clear: both;
+    margin-top: 24px;
+    cursor:pointer;
+   
+}
+
+button[type="submit"],
+input[type="submit"]{
+    display:block;
+    width:160px;
+    height: 42px;
+    margin-top: 24px;
+    cursor:pointer;
+    background-color: rgb(225, 0, 255);
+    color:#ffffff;
+    border:none;
+    border-radius: 6px;
+    font-size: 15px;
+}   
+
+.menu{
+    padding: 12px 16px;
+}
+
+.menu a{
+    display:inline-block;
+    background-color: #eeebf3;
+    color:#0f4c5c;
+    text-decoration: dashed;
+    padding:8px 14px;
+    margin-right: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    border:1px solid rgba(15,76,92,0.20)
+
+}
+
+.menu a:hover{
+    background-color: #acacaf;
+    color:#020d11;
+}
+
+.menu {
+  padding: 12px 16px;
+}
+
+.menu a {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #0f4c5c;
+  text-decoration: none;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: 1px solid rgba(15, 76, 92, 0.2);
+}
+
+.menu a:hover {
+  background-color: #e6f7f5;
+  color: #082f3a;
+}
+
+.menu-ikon {
+  width: 36px;
+  height: 36px;
+  margin-top: 6px;
+  object-fit: contain;
 }

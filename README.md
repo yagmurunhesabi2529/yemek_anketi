@@ -23,4 +23,9 @@ Bu projede Ağ tabanlı programlama dersi için 10 haftalık süreçte geliştir
 ## 5.hafta çalışmaları ve sunum videosu
 **Not:** Bu haftaki güncelleme ve kayıt, bir yakınımın ameliyat olmasından dolayı geç yüklenmiştir.
 **Amaç:** Kullancıların ana yemek,çorba,tatlı ve içecek kategorilerindeki tercihlerini toplamak,son seçimi sonuç ekranında göstermek ve localStorage üzerinden tutulan sayaçlarla toplam katılıma göre tercih sayılarını ve yüzdelerini istatistik sayfasında sunmaktır. 
-**5..hafta ekran kaydı:**[videoyu izlemek için tıklayın](https://drive.google.com/file/d/1k0rMrH9vKU_5dpeh72cCPOSAyK09DuaD/view?usp=sharing)
+**5.hafta ekran kaydı:**[videoyu izlemek için tıklayın](https://drive.google.com/file/d/1k0rMrH9vKU_5dpeh72cCPOSAyK09DuaD/view?usp=sharing)
+
+## 6.hafta çalışamaları ve sunum videosu
+**Not:**bu haftaki güncelleme ve kayıt hocamın ilk gösterimde bende bir eksik bulmaması ve konularda o hafta ilerlememiş olmamızdan dolayıdır. 
+**Amaç:**Hocamın sunumumu beğenmesi ama süsleme aşamasını yetersiz görmesinden dolayı bu hafta bazı noktaları still.css ile süsledim.
+**6.hafta ekran kaydı:**[videoyu izlemek için tıklayın](https://drive.google.com/file/d/1Hh7OukkgTzTV3izl7kpmhOn_sC3oNC0d/view?usp=sharing)

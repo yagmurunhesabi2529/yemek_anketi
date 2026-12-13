@@ -124,7 +124,7 @@ form.addEventListener("submit",function(e){
 
     if(icecek==="kola"){
         var kolaSayisi=Number(localStorage.getItem("icecek_kola"))||0;
-        localStorage.setItem("icecek_kolai",kolaSayisi+1);
+        localStorage.setItem("icecek_kola",kolaSayisi+1);
     }
 
 
@@ -136,9 +136,9 @@ form.addEventListener("submit",function(e){
 
 
 
-    if(icecek==="çay"){
-        var caySayisi=Number(localStorage.getItem("icecek_çay"))||0;
-        localStorage.setItem("icecek_çay",caySayisi+1);
+    if(icecek==="cay"){
+        var caySayisi=Number(localStorage.getItem("icecek_cay"))||0;
+        localStorage.setItem("icecek_cay",caySayisi+1);
     }
 
 
