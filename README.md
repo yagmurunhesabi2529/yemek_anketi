@@ -29,3 +29,7 @@ Bu projede Ağ tabanlı programlama dersi için 10 haftalık süreçte geliştir
 **Not:**bu haftaki güncelleme ve kayıt hocamın ilk gösterimde bende bir eksik bulmaması ve konularda o hafta ilerlememiş olmamızdan dolayıdır. 
 **Amaç:**Hocamın sunumumu beğenmesi ama süsleme aşamasını yetersiz görmesinden dolayı bu hafta bazı noktaları still.css ile süsledim.
 **6.hafta ekran kaydı:**[videoyu izlemek için tıklayın](https://drive.google.com/file/d/1Hh7OukkgTzTV3izl7kpmhOn_sC3oNC0d/view?usp=sharing)
+
+## 7.hafta çalışamları ve sunum videosu
+**Amaç:** Hocamın ilk gösterimde de uyarmış olduğu gibi stil css. kısmını düzenledim;sonuc.html,sonuc.js kısmında çalıştım ve daha süslü bir hale getirdim.
+**6.hafta ekran kaydı:**[videoyu izlemek için tıklayın](https://drive.google.com/file/d/12VZX7WvVjZjpmPw2wwfKoKissduwyjXV/view?usp=sharing)
