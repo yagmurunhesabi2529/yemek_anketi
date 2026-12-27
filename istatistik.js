@@ -84,6 +84,67 @@ if (toplam>0){
     "<p>Şalgam:"+salgam+"/"+toplam+"kişi(%"+salgamYuzde+")</p>"+
     "<p>Gazoz:"+gazoz+"/"+toplam+"kişi(%"+gazozYuzde+")</p>";
 
+    var grafikAlani = document.getElementById("grafikAlani");
+var renkler = ["#0f766e", "#f59e0b", "#3b82f6", "#ef4444", "#8b5cf6"];
+
+function daireOlustur(baslik, liste) {
+  var aci = 0;
+  var parcalar = [];
+  var etiketler = "";
+
+  for (var i = 0; i < liste.length; i++) {
+    var oran = toplam > 0 ? liste[i].adet / toplam : 0;
+    var yuzde = Math.round(oran * 100);
+    var bitis = aci + oran * 360;
+    var renk = renkler[i % renkler.length];
+
+    parcalar.push(renk + " " + aci + "deg " + bitis + "deg");
+    aci = bitis;
+
+    etiketler +=
+      '<li><span class="renk-nokta" style="background:' + renk + ';"></span>' +
+      liste[i].ad + " (%" + yuzde + ")</li>";
+  }
+
+  return (
+    '<div class="pasta-karti">' +
+      "<h3>" + baslik + "</h3>" +
+      '<div class="pasta-daire" style="background:conic-gradient(' + parcalar.join(", ") + ');"></div>' +
+      '<ul class="pasta-lejang">' + etiketler + "</ul>" +
+    "</div>"
+  );
+}
+
+if (grafikAlani) {
+  grafikAlani.innerHTML =
+    daireOlustur("Ana Yemek", [
+      { ad: "Mantı", adet: manti },
+      { ad: "İskender", adet: iskender },
+      { ad: "Lahmacun", adet: lahmacun },
+      { ad: "Hamburger", adet: hamburger },
+      { ad: "Adana Kebap", adet: adana }
+    ]) +
+    daireOlustur("Çorba", [
+      { ad: "Mercimek", adet: mercimek },
+      { ad: "Ezogelin", adet: ezogelin },
+      { ad: "Mantar", adet: mantar },
+      { ad: "Yayla", adet: yayla }
+    ]) +
+    daireOlustur("Tatlı", [
+      { ad: "Ekler", adet: ekler },
+      { ad: "Waffle", adet: waffle },
+      { ad: "Baklava", adet: baklava },
+      { ad: "Künefe", adet: kunefe },
+      { ad: "Trileçe", adet: trilece }
+    ]) +
+    daireOlustur("İçecek", [
+      { ad: "Kola", adet: kola },
+      { ad: "Ayran", adet: ayran },
+      { ad: "Soğuk Çay", adet: cay },
+      { ad: "Şalgam", adet: salgam },
+      { ad: "Gazoz", adet: gazoz }
+    ]);
+}
 
 }else{
     alan.innerHTML="<p>Henüz anket katılımı bulunmuyor.</p>";

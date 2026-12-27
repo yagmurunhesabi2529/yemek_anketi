@@ -2,13 +2,26 @@ var kayit=localStorage.getItem("anketSecimleri");
 if (kayit) {
     var veri= JSON.parse(kayit);
     var alan= document.getElementById("sonucAlani");
+    var etiketler={
+      "adana":"Adana Kebap",
+      "kunefe":"Künefe",
+      "trilece":"Trileçe",
+      "cay":"Çay",
+      "salgam":"Şalgam"
+
+    };
+    var yemekMetni=etiketler[veri.yemek]||veri.yemek;
+    var corbaMetni=etiketler[veri.corba]||veri.corba;
+    var tatliMetni=etiketler[veri.tatli]||veri.tatli;
+    var icecekMetni=etiketler[veri.icecek]||veri.icecek;
+
     
     alan.innerHTML=
         "<p><strong>Ad:</strong>" +veri.ad.toLocaleUpperCase("tr-TR")+"<p/>" +
-        "<p><strong>Ana Yemek:</strong>" +veri.yemek.toLocaleUpperCase("tr-TR") +"<p/>" +
-        "<p><strong>Çorba:</strong>" +veri.corba.toLocaleUpperCase("tr-TR") +"<p/>" +
-        "<p><strong>Tatlı:</strong>" +veri.tatli.toLocaleUpperCase("tr-TR") +"<p/>" +
-        "<p><strong>İçecek:</strong>" +veri.icecek.toLocaleUpperCase("tr-TR") +"<p/>" +
+        "<p><strong>Ana Yemek:</strong>" +yemekMetni.toLocaleUpperCase("tr-TR") +"<p/>" +
+        "<p><strong>Çorba:</strong>" +corbaMetni.toLocaleUpperCase("tr-TR") +"<p/>" +
+        "<p><strong>Tatlı:</strong>" +tatliMetni.toLocaleUpperCase("tr-TR") +"<p/>" +
+        "<p><strong>İçecek:</strong>" +icecekMetni.toLocaleUpperCase("tr-TR") +"<p/>" +
         "<p><a href='index.html'> Yeni bir anket doldurmak için tıklayın.</a></p>" ; 
         yarimAyGoster([veri.yemek,veri.corba,veri.tatli,veri.icecek]);
 }
@@ -31,12 +44,12 @@ function yarimAyGoster(secimler) {
     "yayla": "images/yaylaçorbası.png",
     "waffle": "images/waffle.png",
     "ekler": "images/ekler.png",
-    "künefe": "images/künefe.png",
-    "trileçe": "images/trileçe.png",
-    "çay": "images/soğukçay.png",
+    "kunefe": "images/künefe.png",
+    "trilece": "images/trileçe.png",
+    "cay": "images/soğukçay.png",
     "kola": "images/kola.png",
     "ayran": "images/ayran.png",
-    "şalgam": "images/şalgam.png",
+    "salgam": "images/şalgam.png",
     "gazoz": "images/gazoz.png"
   };
 

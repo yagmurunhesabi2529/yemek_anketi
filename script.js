@@ -64,8 +64,8 @@ form.addEventListener("submit",function(e){
     }
 
     if(yemek==="adana_kebap"){
-        var adanaSayisi=Number(localStorage.getItem("yemek_adana_kebap"))||0;
-        localStorage.setItem("yemek_adana_kebap",adanaSayisi+1);
+        var adanaSayisi=Number(localStorage.getItem("yemek_adana"))||0;
+        localStorage.setItem("yemek_adana",adanaSayisi+1);
     }
 
 
@@ -111,14 +111,14 @@ form.addEventListener("submit",function(e){
     }
 
     if(tatli==="künefe"){
-        var kunefeSayisi=Number(localStorage.getItem("tatli_künefe"))||0;
-        localStorage.setItem("tatli_künefe",kunefeSayisi+1);
+        var kunefeSayisi=Number(localStorage.getItem("tatli_kunefe"))||0;
+        localStorage.setItem("tatli_kunefe",kunefeSayisi+1);
     }
 
 
     if(tatli==="trileçe"){
-        var trileceSayisi=Number(localStorage.getItem("tatli_trileçe"))||0;
-        localStorage.setItem("tatli_trileçe",trileceSayisi+1);
+        var trileceSayisi=Number(localStorage.getItem("tatli_trilece"))||0;
+        localStorage.setItem("tatli_trilece",trileceSayisi+1);
     }
 
 
@@ -143,8 +143,8 @@ form.addEventListener("submit",function(e){
 
 
     if(icecek==="şalgam"){
-        var salgamSayisi=Number(localStorage.getItem("icecek_şalgam"))||0;
-        localStorage.setItem("icecek_şalgam",salgamSayisi+1);
+        var salgamSayisi=Number(localStorage.getItem("icecek_salgam"))||0;
+        localStorage.setItem("icecek_salgam",salgamSayisi+1);
     }
 
 
